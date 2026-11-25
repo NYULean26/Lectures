@@ -1,7 +1,7 @@
 name = "Lectures"
 version = "0.1.0"
 keywords = ["math"]
-defaultTargets = ["Lectures"]
+defaultTargets = ["Lectures", "Lecture12"]
 
 [leanOptions]
 pp.unicode.fun = true # pretty-prints `fun a ↦ b`
@@ -13,3 +13,8 @@ rev = "master"
 
 [[lean_lib]]
 name = "Lectures"
+
+[[lean_lib]]
+name = "Lecture12"
+srcDir = "Week 12"
+roots = ["Lecture12.Box"]
